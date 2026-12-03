@@ -1,0 +1,8 @@
+*.o
+*.d
+*.a
+*.so
+/bin/
+/lib/
+/man/
+objects-set.mk

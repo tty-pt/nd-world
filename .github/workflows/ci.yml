@@ -1,0 +1,15 @@
+name: ci
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  docs:
+    uses: tty-pt/ci/.github/workflows/docs.yml@main
+    with:
+      name: nd-world
+      category: "NeverDark Module"
+    secrets: inherit
